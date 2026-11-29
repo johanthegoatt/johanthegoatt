@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 102 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 104 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/102%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/104%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -25,7 +25,7 @@
 
 ### What I build
 
-Projects that run, not screenshots of projects. Fifty-two of them run in a browser tab and have to
+Projects that run, not screenshots of projects. Fifty-three of them run in a browser tab and have to
 hold their frame rate while they do it, driving hand and face tracking through WebGL particles or
 compute shaders written in WGSL. The rest carry a real backend: schemas, migrations, HTTP APIs, a
 CRDT that reconverges three offline replicas without a server deciding anything. Some are desktop
@@ -41,6 +41,8 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Floorwell](https://github.com/johanthegoatt/floorwell)** | How much laminate or click-vinyl flooring to buy and how it sets out. Put in the room, your plank and the pack coverage, and it gives the packs with waste by pattern, the rows, and the fix for a thin last row — rip the first row to match so both edges are even — plus the underlay, the beading, and the gap, stagger and settle a floating floor needs (Quick-Step / Pergo / BS 8203). Finn the floorboard helps. | JavaScript, SVG |
+| **[Spoutwell](https://github.com/johanthegoatt/spoutwell)** | What gutter and how many downpipes a roof needs to carry its rain away without spilling over the wall. Put in the roof size and pitch and it finds the effective catchment, the flow at 75 mm/hr, the smallest half-round gutter that carries it, and the downpipes — splitting a big roof across outlets and showing how a centre outlet drains twice the roof. Drawn to scale, to Approved Document H / BS EN 12056-3. Drip the raindrop helps. | JavaScript, SVG |
 | **[Radwell](https://github.com/johanthegoatt/radwell)** | What size radiator does a room need? Put in the room and it gives the heat needed in watts and BTU, then the radiator to buy once your boiler or heat pump runs the water cooler than the box assumes — output falls with the water-to-room gap by the EN 442 radiator exponent, so on a heat pump you often need roughly double the rated size. Rad the radiator helps. | JavaScript, SVG |
 | **[Risewell](https://github.com/johanthegoatt/risewell)** | Plan a flight of steps. Put in the floor-to-floor height and it splits the climb into equal steps (every step the same height is the rule people miss), works out the tread depth and the pitch, draws the flight to scale, and ticks the result against the stair rules — UK Building Regs Part K or the US IRC. Newel the post helps. | JavaScript, SVG |
 | **[Hangwell](https://github.com/johanthegoatt/hangwell)** | Where to put the nail. Put in your frame sizes and the wall, and it works out the exact nail height off the floor, spaces a row of frames evenly by lining them up on their centre lines, flags a wide or heavy frame for two hooks, and says what fixing the wall needs for the weight. It draws the wall to scale with every nail marked. Tack the thumbtack helps. | JavaScript, SVG |
@@ -87,6 +89,34 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**29 November 2026**: one new project and twelve everyday tools sharpened, each change backed by a real rule or standard and shipped with tests.
+
+- **New: [Spoutwell](https://github.com/johanthegoatt/spoutwell)** works out the gutter size and the downpipes a roof needs to carry its rain away without spilling over the wall. Put in the roof size and pitch and it finds the effective catchment (the footprint plus half the upright face), the flow at 75 mm/hr, the smallest half-round gutter that carries it and how many downpipes it needs — splitting a big roof across outlets when one won't do, and showing how a centre outlet drains twice the roof of an end one. It draws a section through the slope, gutter and downpipe to scale, to Approved Document H / BS EN 12056-3. Drip the raindrop helps.
+- **[Wattson](https://github.com/johanthegoatt/wattson)**: what's left to shift. On a night-rate (Economy 7) meter it now names the appliance with the most to save by moving it to the cheap hours, with the yearly figure, so load-shifting is a named thing and a pound amount, not a vague "use less at night".
+- **[Fridgewise](https://github.com/johanthegoatt/fridgewise)**: the bottom shelf. Raw meat and fish can drip the bugs food poisoning comes from, so it now flags them when they're in the fridge and reminds you to keep them below ready-to-eat food (UK FSA / FoodSafety.gov); cured bacon counts as raw, cooked deli meat sits up top.
+- **[Packfit](https://github.com/johanthegoatt/packfit)**: medicine and baby food. Mark a liquid as medicine or baby food and it's allowed through the cabin over 100 ml, as the UK CAA and TSA rules allow, with a reminder to declare it at the lane instead of being failed by the 100 ml limit.
+- **[Recoup](https://github.com/johanthegoatt/recoup)**: the faulty-goods timeline. For a faulty UK purchase it now names which of the three Consumer Rights Act 2015 windows you're in — the 30-day right to reject, the 30-days-to-6-months repair window where the trader carries the burden of proof, or 6 months to 6 years where it flips to you.
+- **[Layline](https://github.com/johanthegoatt/layline)**: the real price per m². It now shows what you actually pay per square metre of floor once the waste is in the price, so a cheaper roll that wastes more can be seen to land dearer, and gives the cut-pile run direction so a seam doesn't show as a light-and-dark stripe.
+- **[Batchwise](https://github.com/johanthegoatt/batchwise)**: what doesn't scale straight. Multiply a recipe by three and the salt, raising agent, strong spices and flavourings taste far stronger per spoon than the flour, so on a big change it flags those lines with the cook's rule to go by taste (Serious Eats / Cook's Illustrated).
+- **[GoodHours](https://github.com/johanthegoatt/goodhours)**: the shared window. It now names the longest unbroken stretch of the day where everyone's inside their working hours at once, in the organiser's time, and how wide it is — the band an ordinary meeting should sit in, or a clear "there isn't one" when the group's too spread out.
+- **[ChoreShare](https://github.com/johanthegoatt/choreshare)**: pocket money. For a household that ties chores to an allowance, set a rate per minute and each person's bar shows what they've earned for the week, following the rota so a fairer split of the work is a fairer split of the money.
+- **[EvenUp](https://github.com/johanthegoatt/evenup)**: round-up tipping. Alongside the percentage it now shows the round-up option — bring the bill to a tidy number, the difference is the tip — with the effective percentage, so "just make it a round number" can be seen as mean or generous for the bill.
+- **[Shelf Check](https://github.com/johanthegoatt/shelf-check)**: the waste trap. A multibuy only saves money if you use it before it goes off, so it now warns that a "3 for 2" you won't finish costs more per item you actually eat, not less.
+- **[Prorate](https://github.com/johanthegoatt/prorate)**: the deposit cap. In pounds it checks the deposit against the Tenant Fees Act 2019 cap (five weeks' rent under £50k a year, six above), with a week's rent as the year over 52 — not the month split in four, which is where over-asks creep in.
+- **[RoomCoat](https://github.com/johanthegoatt/roomcoat)**: cold and damp. The recoat waits assume a normal room, so it now stretches them for a cold or damp one (drying roughly doubles per 10 °C colder) and warns that below 10 °C most paint won't cure at all — warm the room first.
+
+**26 November 2026**: one new project and seven everyday tools sharpened, each change backed by a real rule or standard and shipped with tests.
+
+- **New: [Floorwell](https://github.com/johanthegoatt/floorwell)** works out how much laminate or click-vinyl flooring to buy and how it sets out. Put in the room, your plank and the pack coverage, and it gives the packs (5% waste straight, 10% diagonal, 15% herringbone), the rows, and the fix for the thin last row against the far wall — rip the first row down to match so both edges are even. It adds the underlay rolls, the beading round the expansion gap, and the fitting points a floating floor lives or dies by: the 10 mm gap off every wall, the 300 mm staggered joints, and the 48-hour settle (Quick-Step / Pergo / BS 8203). Finn the floorboard helps.
+- **[Radwell](https://github.com/johanthegoatt/radwell)**: the heat-pump question, backwards. Put in a radiator you already have and it works out the flow temperature your system would need for it to meet the room, inverting the EN 442 curve — so you can tell whether your existing rads will cope at 45 °C or need changing.
+- **[Risewell](https://github.com/johanthegoatt/risewell)**: the handrail and the balustrade. It now works out the handrail height band and the fewest spindles along the raking length that keep every gap under the 100 mm sphere a child's head could pass through (Approved Document K / IRC guarding).
+- **[Lawnwell](https://github.com/johanthegoatt/lawnwell)**: feed the ground first. The step people skip before seeding or turfing — a general fertiliser raked in — is now costed by weight and bag at the RHS rate, so the new grass has something to root into.
+- **[Ampton](https://github.com/johanthegoatt/ampton)**: voltage drop down a long lead. Beyond the overload check, it now shows the voltage lost to a long thin lead (the plain resistance sum) and flags when a heater on the end of a reel falls outside the BS 7671 5% guide — shorten it, unwind it, or use thicker cable.
+- **[Hangwell](https://github.com/johanthegoatt/hangwell)**: hanging over the sofa. When the furniture, not eye level, sets the height, it leaves the designer's hand-span of wall above the piece and works out the nail height from there, plus the art width that sits best over a given furniture width.
+- **[Dropmatch](https://github.com/johanthegoatt/dropmatch)**: don't forget the paste. It now adds the packs of adhesive to buy alongside the rolls, reckoning one sachet covers about five rolls (a heavy paper drinks more).
+- **[Picket](https://github.com/johanthegoatt/picket)**: fencing a slope. Give it the ground fall across the run and it steps the panels, working out the bay-to-bay drop and the gap under each panel for the gravel board — and flags when the step is more than a standard 150 mm board can cover.
+- **[Trivet](https://github.com/johanthegoatt/trivet)**: no time to thaw. A cook-from-frozen option stretches the time by the USDA's at-least-50% and takes stuffing and thawing off the table, for the Sunday someone forgot to defrost.
+
 **21 November 2026**: one new project and eight everyday tools sharpened, each change backed by a real rule or standard and shipped with tests.
 
 - **New: [Deckwell](https://github.com/johanthegoatt/deckwell)** works out what to buy and how to lay a timber deck. Put in the deck size and your board, and it gives the boards (with spares), the joists and their spacing, the screws, and the gaps that keep a deck from rotting or cupping — 400 mm joist centres for a square lay, 300 mm for a diagonal, a 5–8 mm board gap and the reminder to leave the underside breathing. It draws the deck to scale with the board rows and the joists underneath, to the TDCA builder's guidance. Dex the deck board helps.
