@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 104 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 105 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/104%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/105%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -42,6 +42,7 @@ stale copy of its own app.
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | **[Floorwell](https://github.com/johanthegoatt/floorwell)** | How much laminate or click-vinyl flooring to buy and how it sets out. Put in the room, your plank and the pack coverage, and it gives the packs with waste by pattern, the rows, and the fix for a thin last row — rip the first row to match so both edges are even — plus the underlay, the beading, and the gap, stagger and settle a floating floor needs (Quick-Step / Pergo / BS 8203). Finn the floorboard helps. | JavaScript, SVG |
+| **[Loftwell](https://github.com/johanthegoatt/loftwell)** | How much loft insulation to buy to reach the recommended 270 mm, how to lay it, and how much it cuts the heat lost through the roof. Put in the loft size and what's already up there and it finds the top-up, splits it into the layer between the joists and the layer over them, counts the rolls, and works out the U-value before and after against the 0.16 Part L benchmark. Drawn to scale, to the Energy Saving Trust guidance. Woolly the loft roll helps. | JavaScript, SVG |
 | **[Spoutwell](https://github.com/johanthegoatt/spoutwell)** | What gutter and how many downpipes a roof needs to carry its rain away without spilling over the wall. Put in the roof size and pitch and it finds the effective catchment, the flow at 75 mm/hr, the smallest half-round gutter that carries it, and the downpipes — splitting a big roof across outlets and showing how a centre outlet drains twice the roof. Drawn to scale, to Approved Document H / BS EN 12056-3. Drip the raindrop helps. | JavaScript, SVG |
 | **[Radwell](https://github.com/johanthegoatt/radwell)** | What size radiator does a room need? Put in the room and it gives the heat needed in watts and BTU, then the radiator to buy once your boiler or heat pump runs the water cooler than the box assumes — output falls with the water-to-room gap by the EN 442 radiator exponent, so on a heat pump you often need roughly double the rated size. Rad the radiator helps. | JavaScript, SVG |
 | **[Risewell](https://github.com/johanthegoatt/risewell)** | Plan a flight of steps. Put in the floor-to-floor height and it splits the climb into equal steps (every step the same height is the rule people miss), works out the tread depth and the pitch, draws the flight to scale, and ticks the result against the stair rules — UK Building Regs Part K or the US IRC. Newel the post helps. | JavaScript, SVG |
@@ -89,6 +90,16 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**30 November 2026**: one new project and six household tools sharpened, each change backed by a real rule or standard and shipped with tests.
+
+- **New: [Loftwell](https://github.com/johanthegoatt/loftwell)** works out how much loft insulation to buy to reach the recommended depth, how to lay it, and how much it cuts the heat lost through the roof. Put in the loft size and what's already up there, and it finds the top-up to 270 mm, splits it into the layer that fills between the joists and the layer that goes over them at right angles to cover the timber, and counts the rolls. It works out the U-value before and after from the depth and the wool's conductivity, and the drop in roof heat loss against the 0.16 Part L benchmark, and draws a section through the loft floor to scale. The 270 mm depth and the two-layer method follow the Energy Saving Trust and the National Insulation Association. Woolly the loft roll helps.
+- **[Lawnwell](https://github.com/johanthegoatt/lawnwell)**: the right time of year. Pick the month and it says whether it is a good time to sow or turf, since grass seed only germinates once the soil is about 8 to 10 degrees and moist, so the RHS points at mid-spring and early autumn and warns off a dry summer and a cold winter. Turf is more forgiving but still roots in best in spring and autumn.
+- **[Hangwell](https://github.com/johanthegoatt/hangwell)**: mounting a TV. A TV is watched sitting down, so its middle wants to sit at seated eye level, lower than a picture. It works the floor heights from the screen diagonal (the real panel height for the aspect ratio), and if the bottom has to clear a mantel it raises the mount and gives the downward tilt angle.
+- **[Dropmatch](https://github.com/johanthegoatt/dropmatch)**: lining the wall first. It now counts the plain lining paper to cross-line the wall before a delicate or dark paper, from the wall size and the standard 10 m by 560 mm lining roll, so the forgotten buy is on the list.
+- **[Barrow](https://github.com/johanthegoatt/barrow)**: next year's top-up. An organic mulch rots down into the soil, so it now works out roughly how much to buy next year to bring the bed back up to depth, about an inch a year for coarse bark and more for a fine compost (UF/IFAS, Illinois Extension). Gravel and sand do not, so they are a one-off.
+- **[Picket](https://github.com/johanthegoatt/picket)**: the preserver. It now works out the fence preserver to protect bare timber, from the fence face area over the coverage (about 5 m2 a litre on sawn timber, which drinks more than a smooth board), and can do both sides and a paint's second coat.
+- **[Subbase](https://github.com/johanthegoatt/subbase)**: the drainage fall. A new patio or drive has to slope so rain runs off away from the house, so it now works out the drop end to end and the drop per metre from the run and a gradient (patio about 1:80, path 1:60, driveway 1:40), flagging a fall too flat to drain. Pavingexpert falls guidance.
+
 **29 November 2026**: one new project and twelve everyday tools sharpened, each change backed by a real rule or standard and shipped with tests.
 
 - **New: [Spoutwell](https://github.com/johanthegoatt/spoutwell)** works out the gutter size and the downpipes a roof needs to carry its rain away without spilling over the wall. Put in the roof size and pitch and it finds the effective catchment (the footprint plus half the upright face), the flow at 75 mm/hr, the smallest half-round gutter that carries it and how many downpipes it needs — splitting a big roof across outlets when one won't do, and showing how a centre outlet drains twice the roof of an end one. It draws a section through the slope, gutter and downpipe to scale, to Approved Document H / BS EN 12056-3. Drip the raindrop helps.
