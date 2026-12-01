@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 105 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 106 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/105%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/106%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -41,6 +41,7 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Studwell](https://github.com/johanthegoatt/studwell)** | What to buy to frame and board an internal stud partition wall. Put in the length and height and it works out the studs at 400 or 600 mm centres, the head and sole plates and the noggins, the plasterboard for both faces, the insulation and the screws, allows for a door opening with its header, and draws the frame to scale. Figures to the British Gypsum White Book and NHBC dry-lining. Noggin the timber offcut helps. | JavaScript, SVG |
 | **[Floorwell](https://github.com/johanthegoatt/floorwell)** | How much laminate or click-vinyl flooring to buy and how it sets out. Put in the room, your plank and the pack coverage, and it gives the packs with waste by pattern, the rows, and the fix for a thin last row — rip the first row to match so both edges are even — plus the underlay, the beading, and the gap, stagger and settle a floating floor needs (Quick-Step / Pergo / BS 8203). Finn the floorboard helps. | JavaScript, SVG |
 | **[Loftwell](https://github.com/johanthegoatt/loftwell)** | How much loft insulation to buy to reach the recommended 270 mm, how to lay it, and how much it cuts the heat lost through the roof. Put in the loft size and what's already up there and it finds the top-up, splits it into the layer between the joists and the layer over them, counts the rolls, and works out the U-value before and after against the 0.16 Part L benchmark. Drawn to scale, to the Energy Saving Trust guidance. Woolly the loft roll helps. | JavaScript, SVG |
 | **[Spoutwell](https://github.com/johanthegoatt/spoutwell)** | What gutter and how many downpipes a roof needs to carry its rain away without spilling over the wall. Put in the roof size and pitch and it finds the effective catchment, the flow at 75 mm/hr, the smallest half-round gutter that carries it, and the downpipes — splitting a big roof across outlets and showing how a centre outlet drains twice the roof. Drawn to scale, to Approved Document H / BS EN 12056-3. Drip the raindrop helps. | JavaScript, SVG |
@@ -90,6 +91,16 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**1 December 2026**: a new partition-wall planner and six building tools sharpened, each change backed by a real rule or standard and shipped with tests.
+
+- **New: [Studwell](https://github.com/johanthegoatt/studwell)** works out what to buy to frame and board an internal stud partition wall. Put in the length and height and it counts the studs (one at each end, the rest at 400 or 600 mm centres), the head and sole plates and the noggins, the plasterboard for both faces, the insulation to fill the gap and the screws, allows for a door opening with its header and trimmer studs, and draws the frame to scale. The spacing and board rules follow the British Gypsum White Book; the 300 mm screw spacing is the NHBC dry-lining figure. Noggin the timber offcut helps.
+- **[Floorwell](https://github.com/johanthegoatt/floorwell)**: two additions. It now fits expansion joints when a floating floor runs past about 12 m (and always under a doorway), since one unbroken sheet moves more than the edge gap can take; and it flags the damp-proof membrane a concrete or screed subfloor needs under the floor, sized with the laps and the upstand (Quick-Step / NWFA / BS 8203).
+- **[Brickwell](https://github.com/johanthegoatt/brickwell)**: two additions. It works out the vertical movement joints a long wall needs — clay brick expands so joints go about every 12 m, concrete block shrinks so every 6 m — and, for a cavity wall, the wall ties to pin the two leaves at about 2.5 per square metre with extras up the opening reveals (NHBC Standards 6.1 / PD 6697).
+- **[Deckwell](https://github.com/johanthegoatt/deckwell)**: the joist span check. Pick a joist size and it checks whether it carries the deck's width between the frame beams, and if not it adds the intermediate bearers to bring each supported span back under the limit (indicative C16 figures to the TDCA Table 4).
+- **[Radwell](https://github.com/johanthegoatt/radwell)**: splitting the heat. A big room warms more evenly with two radiators than one long one, so it now divides the rated output across the number you want and gives the size of each, to sit under the windows.
+- **[Spoutwell](https://github.com/johanthegoatt/spoutwell)**: the parts list. Alongside the gutter and downpipe sizing it now lists the gutter lengths, the union clips, the fascia brackets at about 1 m centres, the stop-ends and running outlets, and the downpipe clips, bends and shoe (FloPlast / Marley fitting instructions).
+- **[Risewell](https://github.com/johanthegoatt/risewell)**: headroom and the stairwell opening. It works out how long the hole in the floor above has to run to keep 2000 mm clear headroom up the pitch line (2032 mm under the IRC), from the floor depth and the pitch — the measurement people miss when they cut a new stairwell.
+
 **30 November 2026**: one new project and six household tools sharpened, each change backed by a real rule or standard and shipped with tests.
 
 - **New: [Loftwell](https://github.com/johanthegoatt/loftwell)** works out how much loft insulation to buy to reach the recommended depth, how to lay it, and how much it cuts the heat lost through the roof. Put in the loft size and what's already up there, and it finds the top-up to 270 mm, splits it into the layer that fills between the joists and the layer that goes over them at right angles to cover the timber, and counts the rolls. It works out the U-value before and after from the depth and the wool's conductivity, and the drop in roof heat loss against the 0.16 Part L benchmark, and draws a section through the loft floor to scale. The 270 mm depth and the two-layer method follow the Energy Saving Trust and the National Insulation Association. Woolly the loft roll helps.
