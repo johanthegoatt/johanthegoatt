@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 106 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 107 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/106%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/107%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -41,6 +41,7 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Shelfwell](https://github.com/johanthegoatt/shelfwell)** | Will the shelf sag? Put in its size, what it's made of and what goes on it, and it works out how many brackets it needs and how far it would dip in the middle, from the loaded-beam deflection formula — the dip rises with the span to the fourth power and falls with the shelf's thickness cubed, so a thicker board beats a deeper one. It draws the shelf sagging between its brackets to scale and flags the fixings. Brack the bracket helps. | JavaScript, SVG |
 | **[Studwell](https://github.com/johanthegoatt/studwell)** | What to buy to frame and board an internal stud partition wall. Put in the length and height and it works out the studs at 400 or 600 mm centres, the head and sole plates and the noggins, the plasterboard for both faces, the insulation and the screws, allows for a door opening with its header, and draws the frame to scale. Figures to the British Gypsum White Book and NHBC dry-lining. Noggin the timber offcut helps. | JavaScript, SVG |
 | **[Floorwell](https://github.com/johanthegoatt/floorwell)** | How much laminate or click-vinyl flooring to buy and how it sets out. Put in the room, your plank and the pack coverage, and it gives the packs with waste by pattern, the rows, and the fix for a thin last row — rip the first row to match so both edges are even — plus the underlay, the beading, and the gap, stagger and settle a floating floor needs (Quick-Step / Pergo / BS 8203). Finn the floorboard helps. | JavaScript, SVG |
 | **[Loftwell](https://github.com/johanthegoatt/loftwell)** | How much loft insulation to buy to reach the recommended 270 mm, how to lay it, and how much it cuts the heat lost through the roof. Put in the loft size and what's already up there and it finds the top-up, splits it into the layer between the joists and the layer over them, counts the rolls, and works out the U-value before and after against the 0.16 Part L benchmark. Drawn to scale, to the Energy Saving Trust guidance. Woolly the loft roll helps. | JavaScript, SVG |
@@ -91,6 +92,17 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**2 December 2026**: a new shelf planner and seven building tools sharpened, each change backed by a real rule or standard and shipped with tests.
+
+- **New: [Shelfwell](https://github.com/johanthegoatt/shelfwell)** answers the question everyone asks before they put a shelf up: will it sag? Put in the shelf's size, what it's made of and what goes on it, and it works out how many brackets it needs and how far the middle would dip, from the standard loaded-beam deflection formula (the same one a woodworker's sagulator uses). The dip climbs with the span to the fourth power and the weight, and falls with the material's stiffness and the shelf's thickness cubed, so a thicker board stiffens it far more than a wider one. It draws the shelf sagging between its brackets against a flat line and flags the fixings for a stud or masonry wall. Brack the bracket helps.
+- **[Loftwell](https://github.com/johanthegoatt/loftwell)**: boarding the loft for storage. Laying boards straight onto the joists squashes the wool down to the joist depth and crushed wool stops insulating, so it now works out the raised loft legs to lift the boards clear of the full 270 mm, and shows the heat penalty of boarding flat — the U-value it throws away (Energy Saving Trust / NIA).
+- **[Deckwell](https://github.com/johanthegoatt/deckwell)**: a picture-frame border. A board run round the edge with the field boards butted into it needs extra framing, because the field-board ends and the border's inner edge can't both sit on one beam, so it adds the border boards and the inner trimmer line right round (TDCA detail).
+- **[Subbase](https://github.com/johanthegoatt/subbase)**: edge restraint. The detail people skip and then watch the drive creep: it now works out the perimeter edgings and the concrete to bed and haunch them, dropping any side that runs against a wall (Pavingexpert guidance).
+- **[Picket](https://github.com/johanthegoatt/picket)**: a gate in the run. A gate is more than a gap — the hinge post carries the swing, so it's set deeper and in more concrete, and it now gives the two gateposts, the hinges (three for a wide gate), the latch and drop bolt, and the rule that trips everyone up: run the brace up from the hinge side or the gate sags.
+- **[Brickwell](https://github.com/johanthegoatt/brickwell)**: weep holes and the base DPC. A cavity wall needs a damp-proof course along the base and open perp joints just above it to drain the cavity, so it now counts the weep holes at 450 mm centres and the DPC length per leaf (NHBC / Approved Document C).
+- **[Floorwell](https://github.com/johanthegoatt/floorwell)**: over underfloor heating. The floor and its underlay insulate the heat from the room, so it now adds their togs and checks them against the 2.5 limit (1.5 for the best output), warning when a thick underlay would throttle the heat and noting the 27 °C surface cap (EN 1264).
+- **[Spoutwell](https://github.com/johanthegoatt/spoutwell)**: room to expand. Plastic gutter grows and shrinks a lot with the weather, so it now works out the total movement over the run and the gap to leave the gutter short of each union's stop, and the rule to sit it loose in the brackets so it can slide (FloPlast / Marley).
+
 **1 December 2026**: a new partition-wall planner and six building tools sharpened, each change backed by a real rule or standard and shipped with tests.
 
 - **New: [Studwell](https://github.com/johanthegoatt/studwell)** works out what to buy to frame and board an internal stud partition wall. Put in the length and height and it counts the studs (one at each end, the rest at 400 or 600 mm centres), the head and sole plates and the noggins, the plasterboard for both faces, the insulation to fill the gap and the screws, allows for a door opening with its header and trimmer studs, and draws the frame to scale. The spacing and board rules follow the British Gypsum White Book; the 300 mm screw spacing is the NHBC dry-lining figure. Noggin the timber offcut helps.
