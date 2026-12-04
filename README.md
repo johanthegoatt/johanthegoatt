@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 108 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 109 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/108%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/109%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -41,6 +41,7 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Claimwell](https://github.com/johanthegoatt/claimwell)** | Reads a JSON Web Token back in plain words. It splits the token on its dots, decodes the header and payload, labels the seven RFC 7519 claims, turns `exp`, `nbf` and `iat` into dates, and says whether it is in date, expired or not valid yet. It flags `alg: none` and the rest, checks an HS256 signature against a secret you paste with the browser's own crypto, spots an encrypted JWE, and blocks every network connection so a pasted token cannot leave the page. Dot helps. | JavaScript, Web Crypto |
 | **[Cronwell](https://github.com/johanthegoatt/cronwell)** | Reads a cron line back in plain words and shows when it runs next. Paste `0 9 * * 1-5` and it says "At 9:00 AM, Monday to Friday", lists the next few run times, and flags which of the five fields is wrong as you type. Handles ranges, lists, steps, names and the `@hourly`…`@yearly` shortcuts, and gets the day-of-month / weekday rule right — both set means either one, the way the original cron does. Run times are worked out in UTC, strictly after now. Tock the clock helps. | JavaScript |
 | **[Shelfwell](https://github.com/johanthegoatt/shelfwell)** | Will the shelf sag? Put in its size, what it's made of and what goes on it, and it works out how many brackets it needs and how far it would dip in the middle, from the loaded-beam deflection formula — the dip rises with the span to the fourth power and falls with the shelf's thickness cubed, so a thicker board beats a deeper one. It draws the shelf sagging between its brackets to scale and flags the fixings. Brack the bracket helps. | JavaScript, SVG |
 | **[Studwell](https://github.com/johanthegoatt/studwell)** | What to buy to frame and board an internal stud partition wall. Put in the length and height and it works out the studs at 400 or 600 mm centres, the head and sole plates and the noggins, the plasterboard for both faces, the insulation and the screws, allows for a door opening with its header, and draws the frame to scale. Figures to the British Gypsum White Book and NHBC dry-lining. Noggin the timber offcut helps. | JavaScript, SVG |
@@ -93,6 +94,15 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**4 December 2026**: a new token inspector and five tools sharpened, each change backed by a standard or a real rule and shipped with tests.
+
+- **New: [Claimwell](https://github.com/johanthegoatt/claimwell)** reads a JSON Web Token back in plain words. Paste a token and it splits it on its dots, decodes the header and payload, labels the seven registered claims from RFC 7519, turns `exp`, `nbf` and `iat` into dates with a rough "in 3 days", and says whether it is in date, expired or not valid yet. It flags the things that bite, `alg: none` first, checks an HS256 signature against a secret you paste with the browser's own crypto, and spots an encrypted JWE rather than choking on it. The page is served with a policy that blocks every network connection, so a pasted token or secret cannot leave it. Dot helps.
+- **[Cronwell](https://github.com/johanthegoatt/cronwell)**: two additions. It now reads the six-field cron form with a seconds field in front, the one Quartz, Spring and node-cron use, down to the second; and it can show the next run times in your own time zone as well as UTC, with a note that cron itself runs in the server's zone, not yours.
+- **[Treadwell](https://github.com/johanthegoatt/treadwell)**: the handrail and guarding. It now works out which sides need a handrail (both when the flight is wider than a metre), the handrail and balustrade heights, and how many balusters fill the raked length so that no 100 mm sphere can pass between them, the rule that stops a small child slipping through (Approved Document K).
+- **[Shelfwell](https://github.com/johanthegoatt/shelfwell)**: the shelf's own weight. A board sags under its own mass before anything is put on it, so the sag now adds the self-weight from the material's density, which matters most for a dense or thick board over a long span, the way a sagulator counts the dead load.
+- **[Brickwell](https://github.com/johanthegoatt/brickwell)**: the footing. It now sizes the concrete strip the wall stands on, at least twice the wall thickness and never under 300 mm wide, with the volume and the bags of ready-mix, and flags a footing that projects further each side than it is deep, which plain concrete cannot carry (Approved Document A).
+- **[Pleatwell](https://github.com/johanthegoatt/pleatwell)**: what hangs the curtain. Alongside the fabric it now lists the heading tape and the hooks (about one every 8 cm of the finished width), or the eyelet rings or the tabs for those headings, the parts the cloth sum leaves out (Rufflette / John Lewis heading-tape guidance).
+
 **3 December 2026**: a new cron tool and six tools sharpened, each change backed by a real rule or standard and shipped with tests.
 
 - **New: [Cronwell](https://github.com/johanthegoatt/cronwell)** reads a cron line back in plain words and shows when it runs next. Paste a line like `0 9 * * 1-5` and it says "At 9:00 AM, Monday to Friday", lists the next few run times with a rough "in 3 hours" beside each, and points out which of the five fields is wrong as you type. It handles ranges, lists, steps, month and weekday names and the `@hourly`…`@yearly` shortcuts, and gets right the rule people forget — when both the day of the month and the weekday are set, the job runs on either one, not both, the way the original cron does. The run times are worked out in UTC so the answer is the same on every machine. Tock the clock helps.
