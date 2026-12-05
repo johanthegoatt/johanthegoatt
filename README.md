@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 109 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 110 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/109%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/110%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -41,6 +41,7 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Crumbwell](https://github.com/johanthegoatt/crumbwell)** | Reads a `Set-Cookie` header back in plain words. Paste one line or a whole response's worth and it lays each cookie out field by field, works out the real expiry (`Max-Age` over `Expires`, neither means a session cookie), and flags the settings that bite: `SameSite=None` or `Partitioned` with no `Secure`, no `HttpOnly` on a cookie a script could read, and a broken `__Host-`/`__Secure-` prefix. Rules from RFC 6265 and the cookie-prefixes draft; the page blocks every network connection. Crumb helps. | JavaScript |
 | **[Claimwell](https://github.com/johanthegoatt/claimwell)** | Reads a JSON Web Token back in plain words. It splits the token on its dots, decodes the header and payload, labels the seven RFC 7519 claims, turns `exp`, `nbf` and `iat` into dates, and says whether it is in date, expired or not valid yet. It flags `alg: none` and the rest, checks an HS256 signature against a secret you paste with the browser's own crypto, spots an encrypted JWE, and blocks every network connection so a pasted token cannot leave the page. Dot helps. | JavaScript, Web Crypto |
 | **[Cronwell](https://github.com/johanthegoatt/cronwell)** | Reads a cron line back in plain words and shows when it runs next. Paste `0 9 * * 1-5` and it says "At 9:00 AM, Monday to Friday", lists the next few run times, and flags which of the five fields is wrong as you type. Handles ranges, lists, steps, names and the `@hourly`…`@yearly` shortcuts, and gets the day-of-month / weekday rule right — both set means either one, the way the original cron does. Run times are worked out in UTC, strictly after now. Tock the clock helps. | JavaScript |
 | **[Shelfwell](https://github.com/johanthegoatt/shelfwell)** | Will the shelf sag? Put in its size, what it's made of and what goes on it, and it works out how many brackets it needs and how far it would dip in the middle, from the loaded-beam deflection formula — the dip rises with the span to the fourth power and falls with the shelf's thickness cubed, so a thicker board beats a deeper one. It draws the shelf sagging between its brackets to scale and flags the fixings. Brack the bracket helps. | JavaScript, SVG |
@@ -94,6 +95,14 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**5 December 2026**: a new cookie inspector, plus the JWT reader, the cron translator, the security scanner and the gutter planner each sharpened, every change backed by a standard and shipped with tests.
+
+- **New: [Crumbwell](https://github.com/johanthegoatt/crumbwell)** reads a `Set-Cookie` header back in plain words. Paste one line or a whole response's worth, one per line, and it lays each cookie out field by field, works out the real expiry (`Max-Age` wins over `Expires`, neither means a session cookie), and flags the settings that bite: `SameSite=None` or `Partitioned` with no `Secure` (the browser drops the cookie), a cookie with no `HttpOnly` that a script could read, and a `__Host-`/`__Secure-` name whose rules aren't met. The rules follow RFC 6265, the cookie-prefixes draft and what the browsers actually do, and the page blocks every network connection so a pasted cookie cannot leave it. Crumb the biscuit helps.
+- **[Claimwell](https://github.com/johanthegoatt/claimwell)**: it now labels the common non-registered claims too, the OpenID Connect ID-token and profile claims and the OAuth access-token claims (`azp`, `nonce`, `auth_time`, `scope`, `email`, `name`…), and calls out a `typ: at+jwt` header as an access token (OpenID Connect Core, RFC 9068), so an ID token or an access token reads without a spec open beside you.
+- **[Cronwell](https://github.com/johanthegoatt/cronwell)**: it now understands the Quartz day specifiers people reach for — `L` for the last day of the month, `d#n` for the nth weekday (`5#3` is the third Friday), `dL` for the last such weekday, and `?` for "no specific value" — read back in plain words and worked through across month boundaries.
+- **[Aegis Scan](https://github.com/johanthegoatt/aegis-scan)**: three more passive checks — a `SameSite=None` cookie set without `Secure` (which browsers silently drop, so the feature quietly breaks), a missing `Permissions-Policy`, and a `Content-Security-Policy` that still allows `unsafe-inline` or `unsafe-eval`. The scanner is now its own public repo.
+- **[Spoutwell](https://github.com/johanthegoatt/spoutwell)**: the gutter fall. It now works out how far to tip the gutter towards its outlet for your run, about 1:600 to 1:350 as a drop in millimetres (half the run each way for a centre outlet), the figure the level-gutter capacity table leaves out.
+
 **4 December 2026**: a new token inspector and five tools sharpened, each change backed by a standard or a real rule and shipped with tests.
 
 - **New: [Claimwell](https://github.com/johanthegoatt/claimwell)** reads a JSON Web Token back in plain words. Paste a token and it splits it on its dots, decodes the header and payload, labels the seven registered claims from RFC 7519, turns `exp`, `nbf` and `iat` into dates with a rough "in 3 days", and says whether it is in date, expired or not valid yet. It flags the things that bite, `alg: none` first, checks an HS256 signature against a secret you paste with the browser's own crypto, and spots an encrypted JWE rather than choking on it. The page is served with a policy that blocks every network connection, so a pasted token or secret cannot leave it. Dot helps.
