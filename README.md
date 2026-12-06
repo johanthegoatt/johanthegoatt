@@ -1,5 +1,5 @@
 <a href="https://johanthegoat.xyz">
-  <img width="100%" alt="Alphonso Braga, full-stack engineer. 110 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
+  <img width="100%" alt="Alphonso Braga, full-stack engineer. 111 projects, 67 running live, 18 backends, 9 languages. A mechanical drill worm bursts out of the ground, arcs over the name and burrows back down." src="./profile/driller.svg">
 </a>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://johanthegoat.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/johanthegoat.xyz-5b9dff?style=flat-square&labelColor=08090a&logo=vercel&logoColor=white"></a>
-  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/110%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
+  <a href="https://johanthegoat.xyz"><img alt="Projects" src="https://img.shields.io/badge/111%20projects-a2a8b0?style=flat-square&labelColor=08090a&logo=github&logoColor=white"></a>
   <a href="https://johanthegoat.xyz"><img alt="Live" src="https://img.shields.io/badge/67%20running%20live-a2a8b0?style=flat-square&labelColor=08090a&logo=googlechrome&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=johanthegoatt&base=2582&label=Profile%20views&color=1f78d1&style=flat">
 </p>
@@ -41,6 +41,7 @@ stale copy of its own app.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[Rangewell](https://github.com/johanthegoatt/rangewell)** | Does a version fit a version range? Put in a version and a range like `^1.2.3` and it says whether it fits, then reads the range back in plain words as a floor and a ceiling. It expands the caret, tilde, wildcard and hyphen shorthands, compares by the semver precedence rules, keeps the rule that a prerelease like `2.0.0-rc.1` does not satisfy `^2.0.0` on its own, and when a version misses says which way. The same check a package manager runs, in the browser with the network blocked. Caret helps. | JavaScript |
 | **[Crumbwell](https://github.com/johanthegoatt/crumbwell)** | Reads a `Set-Cookie` header back in plain words. Paste one line or a whole response's worth and it lays each cookie out field by field, works out the real expiry (`Max-Age` over `Expires`, neither means a session cookie), and flags the settings that bite: `SameSite=None` or `Partitioned` with no `Secure`, no `HttpOnly` on a cookie a script could read, and a broken `__Host-`/`__Secure-` prefix. Rules from RFC 6265 and the cookie-prefixes draft; the page blocks every network connection. Crumb helps. | JavaScript |
 | **[Claimwell](https://github.com/johanthegoatt/claimwell)** | Reads a JSON Web Token back in plain words. It splits the token on its dots, decodes the header and payload, labels the seven RFC 7519 claims, turns `exp`, `nbf` and `iat` into dates, and says whether it is in date, expired or not valid yet. It flags `alg: none` and the rest, checks an HS256 signature against a secret you paste with the browser's own crypto, spots an encrypted JWE, and blocks every network connection so a pasted token cannot leave the page. Dot helps. | JavaScript, Web Crypto |
 | **[Cronwell](https://github.com/johanthegoatt/cronwell)** | Reads a cron line back in plain words and shows when it runs next. Paste `0 9 * * 1-5` and it says "At 9:00 AM, Monday to Friday", lists the next few run times, and flags which of the five fields is wrong as you type. Handles ranges, lists, steps, names and the `@hourly`…`@yearly` shortcuts, and gets the day-of-month / weekday rule right — both set means either one, the way the original cron does. Run times are worked out in UTC, strictly after now. Tock the clock helps. | JavaScript |
@@ -95,6 +96,14 @@ stale copy of its own app.
 ### Latest updates
 
 <!-- updates:start -->
+**6 December 2026**: a new semver range tester, plus the JWT reader, the cookie inspector, the security scanner and the cron translator each sharpened, every change backed by a standard and shipped with tests.
+
+- **New: [Rangewell](https://github.com/johanthegoatt/rangewell)** answers the question every dependency raises: does this version fit this range? Put in a version and a range like `^1.2.3` and it says whether the version fits, then reads the range back in plain words (a caret, a tilde, a wildcard and a hyphen range all expand to a floor and a ceiling it shows you). It keeps the rule that catches everyone, that a prerelease like `2.0.0-rc.1` does not satisfy `^2.0.0` on its own, and when a version misses it says which way: below the floor or past the ceiling. The whole engine (parse, compare by the semver precedence rules, expand a range, test satisfy) runs in the browser with the network blocked, and the precedence chain is checked against the spec's own example in the tests. Caret the little `^` helps.
+- **[Claimwell](https://github.com/johanthegoatt/claimwell)**: it now flags where a verifier is told to find its key, `jku`/`x5u` (a URL to fetch it from) and `jwk`/`x5c` (the token carrying its own key, which a server must never trust), both standard JWT attack surface (RFC 7515, OWASP); it flags timestamps that don't add up (`exp` at or before `iat`, `nbf` at or after `exp`, an `iat` in the future); and it warns when a token is too big for one cookie (about 4 KB) or a request header (about 8 KB), where it would be dropped or rejected before the app ever reads it.
+- **[Crumbwell](https://github.com/johanthegoatt/crumbwell)**: it now checks the characters in the cookie name and value against the rules in RFC 6265 section 4.1.1, since a browser quietly drops a cookie whose name has an illegal character and can cut a value off at a bad one, so a line that looks fine never sets the cookie.
+- **[Aegis Scan](https://github.com/johanthegoatt/aegis-scan)**: two more passive checks, a missing `Cross-Origin-Opener-Policy` (which keeps a page opened from another site cut off from its opener), and a `Content-Security-Policy` that controls scripts but leaves out `base-uri` or `object-src`, both of which can be used to slip past it.
+- **[Cronwell](https://github.com/johanthegoatt/cronwell)**: it now recognises `@reboot`, the one shortcut that isn't a clock schedule, and says it runs once when cron or the daemon starts rather than guessing times for it.
+
 **5 December 2026**: a new cookie inspector, plus the JWT reader, the cron translator, the security scanner and the gutter planner each sharpened, every change backed by a standard and shipped with tests.
 
 - **New: [Crumbwell](https://github.com/johanthegoatt/crumbwell)** reads a `Set-Cookie` header back in plain words. Paste one line or a whole response's worth, one per line, and it lays each cookie out field by field, works out the real expiry (`Max-Age` wins over `Expires`, neither means a session cookie), and flags the settings that bite: `SameSite=None` or `Partitioned` with no `Secure` (the browser drops the cookie), a cookie with no `HttpOnly` that a script could read, and a `__Host-`/`__Secure-` name whose rules aren't met. The rules follow RFC 6265, the cookie-prefixes draft and what the browsers actually do, and the page blocks every network connection so a pasted cookie cannot leave it. Crumb the biscuit helps.
